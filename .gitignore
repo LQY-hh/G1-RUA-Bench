@@ -4,6 +4,7 @@
 !/.gitattributes
 !/README.md
 !/NOTICE.md
+!/LICENSE
 !/requirements.txt
 !/requirements.lock
 !/run

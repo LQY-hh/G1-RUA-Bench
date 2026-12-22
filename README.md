@@ -62,3 +62,7 @@ Linux x86-64，建议 Ubuntu 22.04、CPython 3.10 和可用的 EGL。首次安�
 | `.runtime/`、`.deps/`、`tmp/`、`dist/` | 本地运行环境、生成物、历史试验与发布包，均不纳入源码 |
 
 在项目根目录用 `./run python scripts/package.py` 生成本地发布包。组件许可与项目授权状态见 [NOTICE](NOTICE.md)。
+
+## 许可
+
+本项目自编代码、文档与实验报告采用 [MIT License](LICENSE)（Copyright (c) 2026 LQY-hh）。第三方组件及其资产遵循各自上游条款，详见 [NOTICE](NOTICE.md)。

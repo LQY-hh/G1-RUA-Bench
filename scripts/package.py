@@ -6,7 +6,7 @@ import re
 import zipfile
 
 ROOT=Path(__file__).resolve().parents[1]
-FILES=['README.md','NOTICE.md','requirements.txt','requirements.lock','run','start.sh',
+FILES=['README.md','NOTICE.md','LICENSE','requirements.txt','requirements.lock','run','start.sh',
        '.gitignore','.gitattributes','assets/SHA256SUMS','docs/studio.png',
        'scripts/setup.sh','scripts/build-decoder.sh','scripts/assets.py','scripts/plot_drives.py',
        'scripts/report.py','scripts/latency.py','scripts/package.py','reports/latency.json','reports/README.md','reports/tables.md','reports/outcomes.svg',
