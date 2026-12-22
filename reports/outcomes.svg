@@ -1,0 +1,202 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 530" width="940" height="530" role="img">
+<title>相同 16 次抓取指令的入桶结果和回合均推理时间</title>
+<rect width="940" height="530" rx="16" fill="#101e2b"/>
+<g font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" fill="#ecf4f8">
+<text x="26" y="39" font-size="23" fill="#ecf4f8">端侧策略的任务结果与推理成本</text>
+<text x="26" y="68" font-size="14" fill="#b4c9d8">相同 16 个操作回合，含 8 次闭爪故障。每格代表一次操作。</text>
+<rect x="196.00" y="91" width="13.00" height="13" rx="2" fill="#48d2b4"/>
+<text x="215" y="103" font-size="14" fill="#ecf4f8">成功</text>
+<rect x="282.00" y="91" width="13.00" height="13" rx="2" fill="#ff956c"/>
+<text x="301" y="103" font-size="14" fill="#ecf4f8">误投</text>
+<rect x="354.00" y="91" width="13.00" height="13" rx="2" fill="#496076"/>
+<text x="373" y="103" font-size="14" fill="#ecf4f8">其他未完成</text>
+<text x="26" y="103" font-size="14" fill="#ecf4f8">策略</text>
+<text x="525" y="103" font-size="14" fill="#ecf4f8">成功 / 总数</text>
+<text x="647" y="103" font-size="14" fill="#ecf4f8">每回合平均模型推理时间（秒）</text>
+<rect x="14.00" y="117" width="910.00" height="34" rx="2" fill="#172b3d"/>
+<text x="26" y="139" font-size="15" fill="#ecf4f8">RGB 固定白</text>
+<rect x="196.00" y="124" width="16.00" height="19" rx="2" fill="#48d2b4"/>
+<rect x="215.00" y="124" width="16.00" height="19" rx="2" fill="#48d2b4"/>
+<rect x="234.00" y="124" width="16.00" height="19" rx="2" fill="#48d2b4"/>
+<rect x="253.00" y="124" width="16.00" height="19" rx="2" fill="#48d2b4"/>
+<rect x="272.00" y="124" width="16.00" height="19" rx="2" fill="#48d2b4"/>
+<rect x="291.00" y="124" width="16.00" height="19" rx="2" fill="#48d2b4"/>
+<rect x="310.00" y="124" width="16.00" height="19" rx="2" fill="#48d2b4"/>
+<rect x="329.00" y="124" width="16.00" height="19" rx="2" fill="#48d2b4"/>
+<rect x="348.00" y="124" width="16.00" height="19" rx="2" fill="#ff956c"/>
+<rect x="367.00" y="124" width="16.00" height="19" rx="2" fill="#ff956c"/>
+<rect x="386.00" y="124" width="16.00" height="19" rx="2" fill="#ff956c"/>
+<rect x="405.00" y="124" width="16.00" height="19" rx="2" fill="#ff956c"/>
+<rect x="424.00" y="124" width="16.00" height="19" rx="2" fill="#ff956c"/>
+<rect x="443.00" y="124" width="16.00" height="19" rx="2" fill="#ff956c"/>
+<rect x="462.00" y="124" width="16.00" height="19" rx="2" fill="#ff956c"/>
+<rect x="481.00" y="124" width="16.00" height="19" rx="2" fill="#ff956c"/>
+<text x="530" y="139" font-size="15" fill="#ecf4f8">8 / 16</text>
+<rect x="648.00" y="129" width="0.00" height="10" rx="2" fill="#7ebcff"/>
+<text x="854" y="139" font-size="15" fill="#ecf4f8">0.00</text>
+<text x="26" y="180" font-size="15" fill="#ecf4f8">RGB 指定色</text>
+<rect x="196.00" y="165" width="16.00" height="19" rx="2" fill="#48d2b4"/>
+<rect x="215.00" y="165" width="16.00" height="19" rx="2" fill="#48d2b4"/>
+<rect x="234.00" y="165" width="16.00" height="19" rx="2" fill="#48d2b4"/>
+<rect x="253.00" y="165" width="16.00" height="19" rx="2" fill="#48d2b4"/>
+<rect x="272.00" y="165" width="16.00" height="19" rx="2" fill="#496076"/>
+<rect x="291.00" y="165" width="16.00" height="19" rx="2" fill="#496076"/>
+<rect x="310.00" y="165" width="16.00" height="19" rx="2" fill="#496076"/>
+<rect x="329.00" y="165" width="16.00" height="19" rx="2" fill="#496076"/>
+<rect x="348.00" y="165" width="16.00" height="19" rx="2" fill="#496076"/>
+<rect x="367.00" y="165" width="16.00" height="19" rx="2" fill="#496076"/>
+<rect x="386.00" y="165" width="16.00" height="19" rx="2" fill="#496076"/>
+<rect x="405.00" y="165" width="16.00" height="19" rx="2" fill="#496076"/>
+<rect x="424.00" y="165" width="16.00" height="19" rx="2" fill="#496076"/>
+<rect x="443.00" y="165" width="16.00" height="19" rx="2" fill="#496076"/>
+<rect x="462.00" y="165" width="16.00" height="19" rx="2" fill="#496076"/>
+<rect x="481.00" y="165" width="16.00" height="19" rx="2" fill="#496076"/>
+<text x="530" y="180" font-size="15" fill="#ecf4f8">4 / 16</text>
+<rect x="648.00" y="170" width="0.00" height="10" rx="2" fill="#7ebcff"/>
+<text x="854" y="180" font-size="15" fill="#ecf4f8">0.00</text>
+<rect x="14.00" y="199" width="910.00" height="34" rx="2" fill="#172b3d"/>
+<text x="26" y="221" font-size="15" fill="#ecf4f8">规则</text>
+<rect x="196.00" y="206" width="16.00" height="19" rx="2" fill="#48d2b4"/>
+<rect x="215.00" y="206" width="16.00" height="19" rx="2" fill="#48d2b4"/>
+<rect x="234.00" y="206" width="16.00" height="19" rx="2" fill="#48d2b4"/>
+<rect x="253.00" y="206" width="16.00" height="19" rx="2" fill="#48d2b4"/>
+<rect x="272.00" y="206" width="16.00" height="19" rx="2" fill="#48d2b4"/>
+<rect x="291.00" y="206" width="16.00" height="19" rx="2" fill="#48d2b4"/>
+<rect x="310.00" y="206" width="16.00" height="19" rx="2" fill="#48d2b4"/>
+<rect x="329.00" y="206" width="16.00" height="19" rx="2" fill="#48d2b4"/>
+<rect x="348.00" y="206" width="16.00" height="19" rx="2" fill="#48d2b4"/>
+<rect x="367.00" y="206" width="16.00" height="19" rx="2" fill="#48d2b4"/>
+<rect x="386.00" y="206" width="16.00" height="19" rx="2" fill="#48d2b4"/>
+<rect x="405.00" y="206" width="16.00" height="19" rx="2" fill="#48d2b4"/>
+<rect x="424.00" y="206" width="16.00" height="19" rx="2" fill="#496076"/>
+<rect x="443.00" y="206" width="16.00" height="19" rx="2" fill="#496076"/>
+<rect x="462.00" y="206" width="16.00" height="19" rx="2" fill="#496076"/>
+<rect x="481.00" y="206" width="16.00" height="19" rx="2" fill="#496076"/>
+<text x="530" y="221" font-size="15" fill="#ecf4f8">12 / 16</text>
+<rect x="648.00" y="211" width="0.00" height="10" rx="2" fill="#7ebcff"/>
+<text x="854" y="221" font-size="15" fill="#ecf4f8">0.00</text>
+<text x="26" y="262" font-size="15" fill="#ecf4f8">Qwen3-VL</text>
+<rect x="196.00" y="247" width="16.00" height="19" rx="2" fill="#48d2b4"/>
+<rect x="215.00" y="247" width="16.00" height="19" rx="2" fill="#48d2b4"/>
+<rect x="234.00" y="247" width="16.00" height="19" rx="2" fill="#48d2b4"/>
+<rect x="253.00" y="247" width="16.00" height="19" rx="2" fill="#48d2b4"/>
+<rect x="272.00" y="247" width="16.00" height="19" rx="2" fill="#48d2b4"/>
+<rect x="291.00" y="247" width="16.00" height="19" rx="2" fill="#48d2b4"/>
+<rect x="310.00" y="247" width="16.00" height="19" rx="2" fill="#48d2b4"/>
+<rect x="329.00" y="247" width="16.00" height="19" rx="2" fill="#48d2b4"/>
+<rect x="348.00" y="247" width="16.00" height="19" rx="2" fill="#48d2b4"/>
+<rect x="367.00" y="247" width="16.00" height="19" rx="2" fill="#48d2b4"/>
+<rect x="386.00" y="247" width="16.00" height="19" rx="2" fill="#48d2b4"/>
+<rect x="405.00" y="247" width="16.00" height="19" rx="2" fill="#48d2b4"/>
+<rect x="424.00" y="247" width="16.00" height="19" rx="2" fill="#48d2b4"/>
+<rect x="443.00" y="247" width="16.00" height="19" rx="2" fill="#48d2b4"/>
+<rect x="462.00" y="247" width="16.00" height="19" rx="2" fill="#ff956c"/>
+<rect x="481.00" y="247" width="16.00" height="19" rx="2" fill="#ff956c"/>
+<text x="530" y="262" font-size="15" fill="#ecf4f8">14 / 16</text>
+<rect x="648.00" y="252" width="68.74" height="10" rx="2" fill="#7ebcff"/>
+<text x="854" y="262" font-size="15" fill="#ecf4f8">2.89</text>
+<rect x="14.00" y="281" width="910.00" height="34" rx="2" fill="#172b3d"/>
+<text x="26" y="303" font-size="15" fill="#ecf4f8">Qwen3-VL + RGB</text>
+<rect x="196.00" y="288" width="16.00" height="19" rx="2" fill="#48d2b4"/>
+<rect x="215.00" y="288" width="16.00" height="19" rx="2" fill="#48d2b4"/>
+<rect x="234.00" y="288" width="16.00" height="19" rx="2" fill="#48d2b4"/>
+<rect x="253.00" y="288" width="16.00" height="19" rx="2" fill="#48d2b4"/>
+<rect x="272.00" y="288" width="16.00" height="19" rx="2" fill="#48d2b4"/>
+<rect x="291.00" y="288" width="16.00" height="19" rx="2" fill="#48d2b4"/>
+<rect x="310.00" y="288" width="16.00" height="19" rx="2" fill="#48d2b4"/>
+<rect x="329.00" y="288" width="16.00" height="19" rx="2" fill="#48d2b4"/>
+<rect x="348.00" y="288" width="16.00" height="19" rx="2" fill="#48d2b4"/>
+<rect x="367.00" y="288" width="16.00" height="19" rx="2" fill="#48d2b4"/>
+<rect x="386.00" y="288" width="16.00" height="19" rx="2" fill="#48d2b4"/>
+<rect x="405.00" y="288" width="16.00" height="19" rx="2" fill="#48d2b4"/>
+<rect x="424.00" y="288" width="16.00" height="19" rx="2" fill="#48d2b4"/>
+<rect x="443.00" y="288" width="16.00" height="19" rx="2" fill="#ff956c"/>
+<rect x="462.00" y="288" width="16.00" height="19" rx="2" fill="#ff956c"/>
+<rect x="481.00" y="288" width="16.00" height="19" rx="2" fill="#ff956c"/>
+<text x="530" y="303" font-size="15" fill="#ecf4f8">13 / 16</text>
+<rect x="648.00" y="293" width="80.21" height="10" rx="2" fill="#7ebcff"/>
+<text x="854" y="303" font-size="15" fill="#ecf4f8">3.38</text>
+<text x="26" y="344" font-size="15" fill="#ecf4f8">InternVL3</text>
+<rect x="196.00" y="329" width="16.00" height="19" rx="2" fill="#48d2b4"/>
+<rect x="215.00" y="329" width="16.00" height="19" rx="2" fill="#48d2b4"/>
+<rect x="234.00" y="329" width="16.00" height="19" rx="2" fill="#496076"/>
+<rect x="253.00" y="329" width="16.00" height="19" rx="2" fill="#496076"/>
+<rect x="272.00" y="329" width="16.00" height="19" rx="2" fill="#496076"/>
+<rect x="291.00" y="329" width="16.00" height="19" rx="2" fill="#496076"/>
+<rect x="310.00" y="329" width="16.00" height="19" rx="2" fill="#496076"/>
+<rect x="329.00" y="329" width="16.00" height="19" rx="2" fill="#496076"/>
+<rect x="348.00" y="329" width="16.00" height="19" rx="2" fill="#496076"/>
+<rect x="367.00" y="329" width="16.00" height="19" rx="2" fill="#496076"/>
+<rect x="386.00" y="329" width="16.00" height="19" rx="2" fill="#496076"/>
+<rect x="405.00" y="329" width="16.00" height="19" rx="2" fill="#496076"/>
+<rect x="424.00" y="329" width="16.00" height="19" rx="2" fill="#496076"/>
+<rect x="443.00" y="329" width="16.00" height="19" rx="2" fill="#496076"/>
+<rect x="462.00" y="329" width="16.00" height="19" rx="2" fill="#496076"/>
+<rect x="481.00" y="329" width="16.00" height="19" rx="2" fill="#496076"/>
+<text x="530" y="344" font-size="15" fill="#ecf4f8">2 / 16</text>
+<rect x="648.00" y="334" width="137.92" height="10" rx="2" fill="#7ebcff"/>
+<text x="854" y="344" font-size="15" fill="#ecf4f8">5.81</text>
+<rect x="14.00" y="363" width="910.00" height="34" rx="2" fill="#172b3d"/>
+<text x="26" y="385" font-size="15" fill="#ecf4f8">InternVL3 + RGB</text>
+<rect x="196.00" y="370" width="16.00" height="19" rx="2" fill="#48d2b4"/>
+<rect x="215.00" y="370" width="16.00" height="19" rx="2" fill="#48d2b4"/>
+<rect x="234.00" y="370" width="16.00" height="19" rx="2" fill="#48d2b4"/>
+<rect x="253.00" y="370" width="16.00" height="19" rx="2" fill="#48d2b4"/>
+<rect x="272.00" y="370" width="16.00" height="19" rx="2" fill="#48d2b4"/>
+<rect x="291.00" y="370" width="16.00" height="19" rx="2" fill="#48d2b4"/>
+<rect x="310.00" y="370" width="16.00" height="19" rx="2" fill="#48d2b4"/>
+<rect x="329.00" y="370" width="16.00" height="19" rx="2" fill="#48d2b4"/>
+<rect x="348.00" y="370" width="16.00" height="19" rx="2" fill="#48d2b4"/>
+<rect x="367.00" y="370" width="16.00" height="19" rx="2" fill="#48d2b4"/>
+<rect x="386.00" y="370" width="16.00" height="19" rx="2" fill="#48d2b4"/>
+<rect x="405.00" y="370" width="16.00" height="19" rx="2" fill="#ff956c"/>
+<rect x="424.00" y="370" width="16.00" height="19" rx="2" fill="#ff956c"/>
+<rect x="443.00" y="370" width="16.00" height="19" rx="2" fill="#ff956c"/>
+<rect x="462.00" y="370" width="16.00" height="19" rx="2" fill="#ff956c"/>
+<rect x="481.00" y="370" width="16.00" height="19" rx="2" fill="#ff956c"/>
+<text x="530" y="385" font-size="15" fill="#ecf4f8">11 / 16</text>
+<rect x="648.00" y="375" width="169.16" height="10" rx="2" fill="#7ebcff"/>
+<text x="854" y="385" font-size="15" fill="#ecf4f8">7.12</text>
+<text x="26" y="426" font-size="15" fill="#ecf4f8">SmolVLM</text>
+<rect x="196.00" y="411" width="16.00" height="19" rx="2" fill="#48d2b4"/>
+<rect x="215.00" y="411" width="16.00" height="19" rx="2" fill="#48d2b4"/>
+<rect x="234.00" y="411" width="16.00" height="19" rx="2" fill="#48d2b4"/>
+<rect x="253.00" y="411" width="16.00" height="19" rx="2" fill="#48d2b4"/>
+<rect x="272.00" y="411" width="16.00" height="19" rx="2" fill="#48d2b4"/>
+<rect x="291.00" y="411" width="16.00" height="19" rx="2" fill="#48d2b4"/>
+<rect x="310.00" y="411" width="16.00" height="19" rx="2" fill="#48d2b4"/>
+<rect x="329.00" y="411" width="16.00" height="19" rx="2" fill="#48d2b4"/>
+<rect x="348.00" y="411" width="16.00" height="19" rx="2" fill="#ff956c"/>
+<rect x="367.00" y="411" width="16.00" height="19" rx="2" fill="#ff956c"/>
+<rect x="386.00" y="411" width="16.00" height="19" rx="2" fill="#ff956c"/>
+<rect x="405.00" y="411" width="16.00" height="19" rx="2" fill="#ff956c"/>
+<rect x="424.00" y="411" width="16.00" height="19" rx="2" fill="#ff956c"/>
+<rect x="443.00" y="411" width="16.00" height="19" rx="2" fill="#ff956c"/>
+<rect x="462.00" y="411" width="16.00" height="19" rx="2" fill="#ff956c"/>
+<rect x="481.00" y="411" width="16.00" height="19" rx="2" fill="#ff956c"/>
+<text x="530" y="426" font-size="15" fill="#ecf4f8">8 / 16</text>
+<rect x="648.00" y="416" width="58.17" height="10" rx="2" fill="#7ebcff"/>
+<text x="854" y="426" font-size="15" fill="#ecf4f8">2.45</text>
+<rect x="14.00" y="445" width="910.00" height="34" rx="2" fill="#172b3d"/>
+<text x="26" y="467" font-size="15" fill="#ecf4f8">规则 + Qwen</text>
+<rect x="196.00" y="452" width="16.00" height="19" rx="2" fill="#48d2b4"/>
+<rect x="215.00" y="452" width="16.00" height="19" rx="2" fill="#48d2b4"/>
+<rect x="234.00" y="452" width="16.00" height="19" rx="2" fill="#48d2b4"/>
+<rect x="253.00" y="452" width="16.00" height="19" rx="2" fill="#48d2b4"/>
+<rect x="272.00" y="452" width="16.00" height="19" rx="2" fill="#48d2b4"/>
+<rect x="291.00" y="452" width="16.00" height="19" rx="2" fill="#48d2b4"/>
+<rect x="310.00" y="452" width="16.00" height="19" rx="2" fill="#48d2b4"/>
+<rect x="329.00" y="452" width="16.00" height="19" rx="2" fill="#48d2b4"/>
+<rect x="348.00" y="452" width="16.00" height="19" rx="2" fill="#48d2b4"/>
+<rect x="367.00" y="452" width="16.00" height="19" rx="2" fill="#48d2b4"/>
+<rect x="386.00" y="452" width="16.00" height="19" rx="2" fill="#48d2b4"/>
+<rect x="405.00" y="452" width="16.00" height="19" rx="2" fill="#48d2b4"/>
+<rect x="424.00" y="452" width="16.00" height="19" rx="2" fill="#48d2b4"/>
+<rect x="443.00" y="452" width="16.00" height="19" rx="2" fill="#ff956c"/>
+<rect x="462.00" y="452" width="16.00" height="19" rx="2" fill="#ff956c"/>
+<rect x="481.00" y="452" width="16.00" height="19" rx="2" fill="#ff956c"/>
+<text x="530" y="467" font-size="15" fill="#ecf4f8">13 / 16</text>
+<rect x="648.00" y="457" width="64.48" height="10" rx="2" fill="#7ebcff"/>
+<text x="854" y="467" font-size="15" fill="#ecf4f8">2.72</text>
+<text x="26" y="511" font-size="13" fill="#b4c9d8">G1-RUA-Bench   /   MuJoCo + SONIC     ·     物理在推理时暂停     ·     无模型调用计 0 秒</text>
+</g></svg>

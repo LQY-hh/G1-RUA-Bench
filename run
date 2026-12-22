@@ -1,0 +1,28 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")"
+unset PYTHONHOME PYTHONUSERBASE
+export PYTHONDONTWRITEBYTECODE=1 PYTHONNOUSERSITE=1
+mkdir -p tmp
+export PYTHONPATH=".deps:src" OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+export HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 DO_NOT_TRACK=1
+export MESA_SHADER_CACHE_DISABLE=true PYOPENGL_PLATFORM="${PYOPENGL_PLATFORM:-egl}"
+if [ "${1:-}" = live ]; then
+  shift
+  set -- rua --live --policy qwen --seed 401 \
+    --primitive skill --table "$@"
+fi
+window=no
+if [ "${1:-}" = rua ]; then
+  for arg in "$@"; do
+    if [ "$arg" = --live ]; then window=yes; fi
+  done
+fi
+if [ "${1:-}" = "view" ] || [ "$window" = yes ]; then
+  unset PYOPENGL_PLATFORM
+  export MUJOCO_GL=glfw
+else
+  export MUJOCO_GL=egl EGL_PLATFORM=surfaceless
+fi
+if [ "${1:-}" = "python" ]; then shift; exec .runtime/bin/python3 -BS "$@"; fi
+exec .runtime/bin/python3 -BS src/main.py "$@"

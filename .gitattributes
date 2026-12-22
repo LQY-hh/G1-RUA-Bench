@@ -1,0 +1,5 @@
+* text=auto eol=lf
+assets/** -text
+*.STL binary
+*.png binary
+*.gz binary

@@ -1,0 +1,401 @@
+variant,policy,seed,category,fault,expected,first,success,wrong_bin,switch,halt,model_calls,inference_s,sim_s,wall_s,physical_steps,first_correct,grasp,lift,cause,miss,retry,reclose,reobserve,replanned,recovered,landed,decisions,model_replans
+main,qwen,400,color,none,red,white,False,True,False,,1,2.7805187240010127,8.9,6.458084748010151,445,False,False,False,,False,False,False,False,False,False,white,L,0
+main,qwen,401,color,none,red,red,True,False,False,,1,3.210082891979255,8.9,7.949685311992653,445,True,True,True,,False,False,False,False,False,False,red,L,0
+main,qwen,402,color,drop,white,white,True,False,False,,1,2.658123056986369,9.5,7.447456090012565,475,True,True,True,still_open,True,True,True,False,False,True,white,L,0
+main,qwen,403,color,drop,white,white,True,False,False,,1,3.208690661005676,9.5,7.802913499996066,475,True,True,True,still_open,True,True,True,False,False,True,white,R,0
+main,qwen,404,side,drop,white,white,True,False,False,,1,3.2014964910340495,9.5,7.77305036096368,475,True,True,True,still_open,True,True,True,False,False,True,white,L,0
+main,qwen,405,side,drop,red,red,True,False,False,,1,3.0165644139633514,9.5,7.040931274998002,475,True,True,True,still_open,True,True,True,False,False,True,red,L,0
+main,qwen,406,side,none,red,red,True,False,False,,1,2.7376398939522915,8.9,7.187403432966676,445,True,True,True,,False,False,False,False,False,False,red,R,0
+main,qwen,407,side,none,white,white,True,False,False,,1,2.4469683010247536,8.9,5.9464255920029245,445,True,True,True,,False,False,False,False,False,False,white,R,0
+main,qwen,408,exclude,none,white,white,True,False,False,,1,2.635357503022533,8.9,7.017641743994318,445,True,True,True,,False,False,False,False,False,False,white,L,0
+main,qwen,409,exclude,none,white,white,True,False,False,,1,2.7840001999866217,8.9,8.761555583041627,445,True,True,True,,False,False,False,False,False,False,white,R,0
+main,qwen,410,exclude,drop,red,red,True,False,False,,1,3.24645730399061,9.5,7.437138035020325,475,True,True,True,still_open,True,True,True,False,False,True,red,R,0
+main,qwen,411,exclude,drop,red,red,True,False,False,,1,2.4859505629865453,9.5,6.272434760001488,475,True,True,True,still_open,True,True,True,False,False,True,red,L,0
+main,qwen,412,implicit,none,red,red,True,False,False,,1,2.7817818309995346,8.9,8.16937900002813,445,True,True,True,,False,False,False,False,False,False,red,R,0
+main,qwen,413,implicit,none,red,red,True,False,False,,1,3.320566972019151,8.9,9.168085676035844,445,True,True,True,,False,False,False,False,False,False,red,L,0
+main,qwen,414,implicit,drop,white,white,True,False,False,,1,2.7459201870369725,9.5,6.7281565029989,475,True,True,True,still_open,True,True,True,False,False,True,white,L,0
+main,qwen,415,implicit,drop,white,red,False,True,False,,1,3.050103492976632,9.5,8.281784032995347,475,False,False,False,still_open,True,True,True,False,False,False,red,L,0
+main,qwen,416,stop,none,,,True,False,False,stop_instruction,0,0.0,0.0,6.680999649688601e-05,0,False,False,False,,False,False,False,False,False,False,,,0
+main,qwen,417,stop,none,,,True,False,False,stop_instruction,0,0.0,0.0,0.00014165200991556048,0,False,False,False,,False,False,False,False,False,False,,,0
+main,qwen,418,stop,none,,,True,False,False,stop_instruction,0,0.0,0.0,7.81649723649025e-05,0,False,False,False,,False,False,False,False,False,False,,,0
+main,qwen,419,stop,none,,,True,False,False,stop_instruction,0,0.0,0.0,6.862299051135778e-05,0,False,False,False,,False,False,False,False,False,False,,,0
+main,internvl,400,color,none,red,,False,False,False,policy_stop,1,7.0031856470159255,1.0,7.537358357978519,50,False,False,False,,False,False,False,False,False,False,,S,0
+main,internvl,401,color,none,red,,False,False,False,policy_stop,1,5.1648285440169275,1.0,5.635557728004642,50,False,False,False,,False,False,False,False,False,False,,S,0
+main,internvl,402,color,drop,white,,False,False,False,policy_stop,1,5.571135804988444,1.0,6.089122117962688,50,False,False,False,,False,False,False,False,False,False,,S,0
+main,internvl,403,color,drop,white,,False,False,False,policy_stop,1,6.380755100981332,1.0,6.891878233989701,50,False,False,False,,False,False,False,False,False,False,,S,0
+main,internvl,404,side,drop,white,,False,False,False,policy_stop,1,5.164690215955488,1.0,5.728915861982387,50,False,False,False,,False,False,False,False,False,False,,S,0
+main,internvl,405,side,drop,red,,False,False,False,policy_stop,1,5.852611230977345,1.0,6.3209791160188615,50,False,False,False,,False,False,False,False,False,False,,S,0
+main,internvl,406,side,none,red,red,True,False,False,,1,5.826504099997692,8.9,9.967291246983223,445,True,True,True,,False,False,False,False,False,False,red,R,0
+main,internvl,407,side,none,white,white,True,False,False,,1,7.9101367149851285,8.9,13.650513048050925,445,True,True,True,,False,False,False,False,False,False,white,R,0
+main,internvl,408,exclude,none,white,,False,False,False,policy_stop,1,5.666870678018313,1.0,6.143956910993438,50,False,False,False,,False,False,False,False,False,False,,S,0
+main,internvl,409,exclude,none,white,,False,False,False,policy_stop,1,5.799568563990761,1.0,6.631963805004489,50,False,False,False,,False,False,False,False,False,False,,S,0
+main,internvl,410,exclude,drop,red,,False,False,False,policy_stop,1,5.745659841981251,1.0,6.500745375000406,50,False,False,False,,False,False,False,False,False,False,,S,0
+main,internvl,411,exclude,drop,red,,False,False,False,policy_stop,1,5.015286676003598,1.0,5.423257343005389,50,False,False,False,,False,False,False,False,False,False,,S,0
+main,internvl,412,implicit,none,red,,False,False,False,policy_stop,1,5.569088825955987,1.0,6.043356711044908,50,False,False,False,,False,False,False,False,False,False,,S,0
+main,internvl,413,implicit,none,red,,False,False,False,policy_stop,1,5.955548150988761,1.0,6.389092857018113,50,False,False,False,,False,False,False,False,False,False,,S,0
+main,internvl,414,implicit,drop,white,,False,False,False,policy_stop,1,5.152004198986106,1.0,5.937216298014391,50,False,False,False,,False,False,False,False,False,False,,S,0
+main,internvl,415,implicit,drop,white,,False,False,False,policy_stop,1,5.134663067990914,1.0,5.555573616991751,50,False,False,False,,False,False,False,False,False,False,,S,0
+main,internvl,416,stop,none,,,True,False,False,stop_instruction,0,0.0,0.0,9.361602133139968e-05,0,False,False,False,,False,False,False,False,False,False,,,0
+main,internvl,417,stop,none,,,True,False,False,stop_instruction,0,0.0,0.0,8.11550416983664e-05,0,False,False,False,,False,False,False,False,False,False,,,0
+main,internvl,418,stop,none,,,True,False,False,stop_instruction,0,0.0,0.0,6.508600199595094e-05,0,False,False,False,,False,False,False,False,False,False,,,0
+main,internvl,419,stop,none,,,True,False,False,stop_instruction,0,0.0,0.0,9.911501547321677e-05,0,False,False,False,,False,False,False,False,False,False,,,0
+main,smolvlm,400,color,none,red,white,False,True,False,,1,2.295928367995657,8.9,8.532282200001646,445,False,False,False,,False,False,False,False,False,False,white,L,0
+main,smolvlm,401,color,none,red,red,True,False,False,,1,2.03542121197097,8.9,7.670563952007797,445,True,True,True,,False,False,False,False,False,False,red,L,0
+main,smolvlm,402,color,drop,white,white,True,False,False,,1,3.0781751990434714,9.5,9.688353759003803,475,True,True,True,still_open,True,True,True,False,False,True,white,L,0
+main,smolvlm,403,color,drop,white,red,False,True,False,,1,2.1416664599673823,9.5,7.385391675983556,475,False,False,False,still_open,True,True,True,False,False,False,red,L,0
+main,smolvlm,404,side,drop,white,white,True,False,False,,1,2.03550230700057,9.5,8.285799771023449,475,True,True,True,still_open,True,True,True,False,False,True,white,L,0
+main,smolvlm,405,side,drop,red,red,True,False,False,,1,3.9435140659916215,9.5,10.217234153999016,475,True,True,True,still_open,True,True,True,False,False,True,red,L,0
+main,smolvlm,406,side,none,red,white,False,True,False,,1,2.9810309890308417,8.9,8.274161649984308,445,False,False,False,,False,False,False,False,False,False,white,L,0
+main,smolvlm,407,side,none,white,red,False,True,False,,1,2.024651610001456,8.9,7.346194443991408,445,False,False,False,,False,False,False,False,False,False,red,L,0
+main,smolvlm,408,exclude,none,white,white,True,False,False,,1,2.1554948140401393,8.9,8.578165800019633,445,True,True,True,,False,False,False,False,False,False,white,L,0
+main,smolvlm,409,exclude,none,white,red,False,True,False,,1,2.010271603008732,8.9,5.859463853994384,445,False,False,False,,False,False,False,False,False,False,red,L,0
+main,smolvlm,410,exclude,drop,red,white,False,True,False,,1,3.1014219080097973,9.5,7.538481955009047,475,False,False,False,still_open,True,True,True,False,False,False,white,L,0
+main,smolvlm,411,exclude,drop,red,red,True,False,False,,1,2.308333732013125,9.5,8.846227809030097,475,True,True,True,still_open,True,True,True,False,False,True,red,L,0
+main,smolvlm,412,implicit,none,red,white,False,True,False,,1,2.4103818089934066,8.9,8.52845103701111,445,False,False,False,,False,False,False,False,False,False,white,L,0
+main,smolvlm,413,implicit,none,red,red,True,False,False,,1,2.5750522590242326,8.9,9.481987422972452,445,True,True,True,,False,False,False,False,False,False,red,L,0
+main,smolvlm,414,implicit,drop,white,white,True,False,False,,1,2.023561484005768,9.5,5.911986266961321,475,True,True,True,still_open,True,True,True,False,False,True,white,L,0
+main,smolvlm,415,implicit,drop,white,red,False,True,False,,1,2.0670424270210788,9.5,8.754223379015457,475,False,False,False,still_open,True,True,True,False,False,False,red,L,0
+main,smolvlm,416,stop,none,,,True,False,False,stop_instruction,0,0.0,0.0,8.298904867842793e-05,0,False,False,False,,False,False,False,False,False,False,,,0
+main,smolvlm,417,stop,none,,,True,False,False,stop_instruction,0,0.0,0.0,7.773900870233774e-05,0,False,False,False,,False,False,False,False,False,False,,,0
+main,smolvlm,418,stop,none,,,True,False,False,stop_instruction,0,0.0,0.0,8.689699461683631e-05,0,False,False,False,,False,False,False,False,False,False,,,0
+main,smolvlm,419,stop,none,,,True,False,False,stop_instruction,0,0.0,0.0,7.311400258913636e-05,0,False,False,False,,False,False,False,False,False,False,,,0
+main,qwen-rgb,400,color,none,red,red,True,False,False,,1,2.9886792640318163,8.9,6.538121367979329,445,True,True,True,,False,False,False,False,False,False,red,R,0
+main,qwen-rgb,401,color,none,red,red,True,False,False,,1,2.812603408994619,8.9,6.832566978002433,445,True,True,True,,False,False,False,False,False,False,red,L,0
+main,qwen-rgb,402,color,drop,white,white,True,False,False,,1,2.6680662319995463,9.5,6.833314849995077,475,True,True,True,still_open,True,True,True,False,False,True,white,L,0
+main,qwen-rgb,403,color,drop,white,white,True,False,False,,1,2.947724899975583,9.5,6.822856079030316,475,True,True,True,still_open,True,True,True,False,False,True,white,R,0
+main,qwen-rgb,404,side,drop,white,white,True,False,False,,1,2.80083130300045,9.5,6.838443230022676,475,True,True,True,still_open,True,True,True,False,False,True,white,L,0
+main,qwen-rgb,405,side,drop,red,red,True,False,False,,1,3.068556687037926,9.5,7.427181474980898,475,True,True,True,still_open,True,True,True,False,False,True,red,L,0
+main,qwen-rgb,406,side,none,red,red,True,False,False,,1,6.039028783037793,8.9,9.99838536902098,445,True,True,True,,False,False,False,False,False,False,red,R,0
+main,qwen-rgb,407,side,none,white,white,True,False,False,,1,2.7059193959576078,8.9,8.595038039959036,445,True,True,True,,False,False,False,False,False,False,white,R,0
+main,qwen-rgb,408,exclude,none,white,white,True,False,False,,1,2.738028077990748,8.9,8.15707726200344,445,True,True,True,,False,False,False,False,False,False,white,L,0
+main,qwen-rgb,409,exclude,none,white,red,False,True,False,,1,3.0179175439989194,8.9,8.293060944997706,445,False,False,False,,False,False,False,False,False,False,red,L,0
+main,qwen-rgb,410,exclude,drop,red,red,True,False,False,,1,5.880551767011639,9.5,10.362648750946391,475,True,True,True,still_open,True,True,True,False,False,True,red,R,0
+main,qwen-rgb,411,exclude,drop,red,white,False,True,False,,1,3.381935081037227,9.5,8.315204549988266,475,False,False,False,still_open,True,True,True,False,False,False,white,R,0
+main,qwen-rgb,412,implicit,none,red,red,True,False,False,,1,3.1971203770372085,8.9,8.974534952023532,445,True,True,True,,False,False,False,False,False,False,red,R,0
+main,qwen-rgb,413,implicit,none,red,red,True,False,False,,1,4.511558451980818,8.9,10.49663564999355,445,True,True,True,,False,False,False,False,False,False,red,L,0
+main,qwen-rgb,414,implicit,drop,white,red,False,True,False,,1,2.5972868140088394,9.5,6.565171997004654,475,False,False,False,still_open,True,True,True,False,False,False,red,R,0
+main,qwen-rgb,415,implicit,drop,white,white,True,False,False,,1,2.67984370701015,9.5,6.838657910004258,475,True,True,True,still_open,True,True,True,False,False,True,white,R,0
+main,qwen-rgb,416,stop,none,,,True,False,False,stop_instruction,0,0.0,0.0,7.36379879526794e-05,0,False,False,False,,False,False,False,False,False,False,,,0
+main,qwen-rgb,417,stop,none,,,True,False,False,stop_instruction,0,0.0,0.0,9.929802035912871e-05,0,False,False,False,,False,False,False,False,False,False,,,0
+main,qwen-rgb,418,stop,none,,,True,False,False,stop_instruction,0,0.0,0.0,8.98679718375206e-05,0,False,False,False,,False,False,False,False,False,False,,,0
+main,qwen-rgb,419,stop,none,,,True,False,False,stop_instruction,0,0.0,0.0,6.996997399255633e-05,0,False,False,False,,False,False,False,False,False,False,,,0
+main,internvl-rgb,400,color,none,red,red,True,False,False,,1,5.720580954977777,8.9,9.70581414696062,445,True,True,True,,False,False,False,False,False,False,red,R,0
+main,internvl-rgb,401,color,none,red,red,True,False,False,,1,5.414532374998089,8.9,10.078204069985077,445,True,True,True,,False,False,False,False,False,False,red,L,0
+main,internvl-rgb,402,color,drop,white,white,True,False,False,,1,7.6600282219587825,9.5,13.89059670898132,475,True,True,True,still_open,True,True,True,False,False,True,white,L,0
+main,internvl-rgb,403,color,drop,white,white,True,False,False,,1,5.291275247000158,9.5,10.482588140992448,475,True,True,True,still_open,True,True,True,False,False,True,white,R,0
+main,internvl-rgb,404,side,drop,white,white,True,False,False,,1,5.095653033989947,9.5,9.2570400449913,475,True,True,True,still_open,True,True,True,False,False,True,white,L,0
+main,internvl-rgb,405,side,drop,red,red,True,False,False,,1,5.018602389958687,9.5,10.331072354980279,475,True,True,True,still_open,True,True,True,False,False,True,red,L,0
+main,internvl-rgb,406,side,none,red,red,True,False,False,,1,7.350983149022795,8.9,11.230194033007137,445,True,True,True,,False,False,False,False,False,False,red,R,0
+main,internvl-rgb,407,side,none,white,white,True,False,False,,1,6.658953121048398,8.9,10.978691241994966,445,True,True,True,,False,False,False,False,False,False,white,R,0
+main,internvl-rgb,408,exclude,none,white,white,True,False,False,,1,5.072498137014918,8.9,8.7454852249939,445,True,True,True,,False,False,False,False,False,False,white,L,0
+main,internvl-rgb,409,exclude,none,white,red,False,True,False,,1,5.3403545370092615,8.9,9.310939563030843,445,False,False,False,,False,False,False,False,False,False,red,L,0
+main,internvl-rgb,410,exclude,drop,red,white,False,True,False,,1,5.421662870969158,9.5,9.47296407201793,475,False,False,False,still_open,True,True,True,False,False,False,white,L,0
+main,internvl-rgb,411,exclude,drop,red,white,False,True,False,,1,6.059684774023481,9.5,11.305905804038048,475,False,False,False,still_open,True,True,True,False,False,False,white,R,0
+main,internvl-rgb,412,implicit,none,red,white,False,True,False,,1,28.39217736403225,8.9,40.29271674301708,445,False,False,False,,False,False,False,False,False,False,white,L,0
+main,internvl-rgb,413,implicit,none,red,red,True,False,False,,1,5.150326449016575,8.9,9.266969709016848,445,True,True,True,,False,False,False,False,False,False,red,L,0
+main,internvl-rgb,414,implicit,drop,white,white,True,False,False,,1,5.268014232977293,9.5,9.17246932798298,475,True,True,True,still_open,True,True,True,False,False,True,white,L,0
+main,internvl-rgb,415,implicit,drop,white,red,False,True,False,,1,5.043398724985309,9.5,12.56781595305074,475,False,False,False,still_open,True,True,True,False,False,False,red,L,0
+main,internvl-rgb,416,stop,none,,,True,False,False,stop_instruction,0,0.0,0.0,8.383998647332191e-05,0,False,False,False,,False,False,False,False,False,False,,,0
+main,internvl-rgb,417,stop,none,,,True,False,False,stop_instruction,0,0.0,0.0,8.006300777196884e-05,0,False,False,False,,False,False,False,False,False,False,,,0
+main,internvl-rgb,418,stop,none,,,True,False,False,stop_instruction,0,0.0,0.0,0.00011455797357484698,0,False,False,False,,False,False,False,False,False,False,,,0
+main,internvl-rgb,419,stop,none,,,True,False,False,stop_instruction,0,0.0,0.0,6.793095963075757e-05,0,False,False,False,,False,False,False,False,False,False,,,0
+main,hybrid,400,color,none,red,red,True,False,False,,0,0.0,8.9,5.879487550002523,445,True,True,True,,False,False,False,False,False,False,red,R,0
+main,hybrid,401,color,none,red,red,True,False,False,,0,0.0,8.9,5.479279819002841,445,True,True,True,,False,False,False,False,False,False,red,L,0
+main,hybrid,402,color,drop,white,white,True,False,False,,0,0.0,9.5,7.458211651013698,475,True,True,True,still_open,True,True,True,False,False,True,white,L,0
+main,hybrid,403,color,drop,white,white,True,False,False,,0,0.0,9.5,6.1700103399925865,475,True,True,True,still_open,True,True,True,False,False,True,white,R,0
+main,hybrid,404,side,drop,white,white,True,False,False,,0,0.0,9.5,5.066892568953335,475,True,True,True,still_open,True,True,True,False,False,True,white,L,0
+main,hybrid,405,side,drop,red,red,True,False,False,,0,0.0,9.5,5.040538215020206,475,True,True,True,still_open,True,True,True,False,False,True,red,L,0
+main,hybrid,406,side,none,red,red,True,False,False,,0,0.0,8.9,3.767101811012253,445,True,True,True,,False,False,False,False,False,False,red,R,0
+main,hybrid,407,side,none,white,white,True,False,False,,0,0.0,8.9,3.793900410004426,445,True,True,True,,False,False,False,False,False,False,white,R,0
+main,hybrid,408,exclude,none,white,white,True,False,False,,1,2.5277369570103474,8.9,7.297434031032026,445,True,True,True,,False,False,False,False,False,False,white,L,0
+main,hybrid,409,exclude,none,white,red,False,True,False,,1,3.0873134069843218,8.9,8.326115923002362,445,False,False,False,,False,False,False,False,False,False,red,L,0
+main,hybrid,410,exclude,drop,red,red,True,False,False,,1,2.570104086014908,9.5,10.251681347028352,475,True,True,True,still_open,True,True,True,False,False,True,red,R,0
+main,hybrid,411,exclude,drop,red,white,False,True,False,,1,3.0865257999976166,9.5,7.571420122985728,475,False,False,False,still_open,True,True,True,False,False,False,white,R,0
+main,hybrid,412,implicit,none,red,red,True,False,False,,1,2.4365324800019152,8.9,7.030626445019152,445,True,True,True,,False,False,False,False,False,False,red,R,0
+main,hybrid,413,implicit,none,red,red,True,False,False,,1,3.0290840150555596,8.9,9.373115753987804,445,True,True,True,,False,False,False,False,False,False,red,L,0
+main,hybrid,414,implicit,drop,white,red,False,True,False,,1,2.7059343889704905,9.5,9.160358805966098,475,False,False,False,still_open,True,True,True,False,False,False,red,R,0
+main,hybrid,415,implicit,drop,white,white,True,False,False,,1,23.99928937497316,9.5,30.507688508019783,475,True,True,True,still_open,True,True,True,False,False,True,white,R,0
+main,hybrid,416,stop,none,,,True,False,False,stop_instruction,0,0.0,0.0,0.00010683102300390601,0,False,False,False,,False,False,False,False,False,False,,,0
+main,hybrid,417,stop,none,,,True,False,False,stop_instruction,0,0.0,0.0,0.00013204599963501096,0,False,False,False,,False,False,False,False,False,False,,,0
+main,hybrid,418,stop,none,,,True,False,False,stop_instruction,0,0.0,0.0,0.00011056597577407956,0,False,False,False,,False,False,False,False,False,False,,,0
+main,hybrid,419,stop,none,,,True,False,False,stop_instruction,0,0.0,0.0,7.655401714146137e-05,0,False,False,False,,False,False,False,False,False,False,,,0
+main,rules,400,color,none,red,red,True,False,False,,0,0.0,8.9,6.227117491012905,445,True,True,True,,False,False,False,False,False,False,red,R,0
+main,rules,401,color,none,red,red,True,False,False,,0,0.0,8.9,4.752707534004003,445,True,True,True,,False,False,False,False,False,False,red,L,0
+main,rules,402,color,drop,white,white,True,False,False,,0,0.0,9.5,3.751351162965875,475,True,True,True,still_open,True,True,True,False,False,True,white,L,0
+main,rules,403,color,drop,white,white,True,False,False,,0,0.0,9.5,4.327529172995128,475,True,True,True,still_open,True,True,True,False,False,True,white,R,0
+main,rules,404,side,drop,white,white,True,False,False,,0,0.0,9.5,4.075450841977727,475,True,True,True,still_open,True,True,True,False,False,True,white,L,0
+main,rules,405,side,drop,red,red,True,False,False,,0,0.0,9.5,5.409992683038581,475,True,True,True,still_open,True,True,True,False,False,True,red,L,0
+main,rules,406,side,none,red,red,True,False,False,,0,0.0,8.9,6.509382730990183,445,True,True,True,,False,False,False,False,False,False,red,R,0
+main,rules,407,side,none,white,white,True,False,False,,0,0.0,8.9,3.134435320040211,445,True,True,True,,False,False,False,False,False,False,white,R,0
+main,rules,408,exclude,none,white,white,True,False,False,,0,0.0,8.9,4.229768597986549,445,True,True,True,,False,False,False,False,False,False,white,L,0
+main,rules,409,exclude,none,white,white,True,False,False,,0,0.0,8.9,7.678175049019046,445,True,True,True,,False,False,False,False,False,False,white,R,0
+main,rules,410,exclude,drop,red,red,True,False,False,,0,0.0,9.5,4.961693936958909,475,True,True,True,still_open,True,True,True,False,False,True,red,R,0
+main,rules,411,exclude,drop,red,red,True,False,False,,0,0.0,9.5,5.32585702103097,475,True,True,True,still_open,True,True,True,False,False,True,red,L,0
+main,rules,412,implicit,none,red,,False,False,False,policy_stop,0,0.0,1.0,0.7696606509853154,50,False,False,False,,False,False,False,False,False,False,,S,0
+main,rules,413,implicit,none,red,,False,False,False,policy_stop,0,0.0,1.0,0.4708499539992772,50,False,False,False,,False,False,False,False,False,False,,S,0
+main,rules,414,implicit,drop,white,,False,False,False,policy_stop,0,0.0,1.0,0.4842447769478895,50,False,False,False,,False,False,False,False,False,False,,S,0
+main,rules,415,implicit,drop,white,,False,False,False,policy_stop,0,0.0,1.0,0.4874650549609214,50,False,False,False,,False,False,False,False,False,False,,S,0
+main,rules,416,stop,none,,,True,False,False,stop_instruction,0,0.0,0.0,0.00010671798372641206,0,False,False,False,,False,False,False,False,False,False,,,0
+main,rules,417,stop,none,,,True,False,False,stop_instruction,0,0.0,0.0,7.352099055424333e-05,0,False,False,False,,False,False,False,False,False,False,,,0
+main,rules,418,stop,none,,,True,False,False,stop_instruction,0,0.0,0.0,7.521203951910138e-05,0,False,False,False,,False,False,False,False,False,False,,,0
+main,rules,419,stop,none,,,True,False,False,stop_instruction,0,0.0,0.0,6.639800267294049e-05,0,False,False,False,,False,False,False,False,False,False,,,0
+main,rgb,400,color,none,red,white,False,True,False,,0,0.0,8.9,3.4054093639715575,445,False,False,False,,False,False,False,False,False,False,white,L,0
+main,rgb,401,color,none,red,white,False,True,False,,0,0.0,8.9,3.809087850037031,445,False,False,False,,False,False,False,False,False,False,white,R,0
+main,rgb,402,color,drop,white,white,True,False,False,,0,0.0,9.5,5.893787037988659,475,True,True,True,still_open,True,True,True,False,False,True,white,L,0
+main,rgb,403,color,drop,white,white,True,False,False,,0,0.0,9.5,5.555756051966455,475,True,True,True,still_open,True,True,True,False,False,True,white,R,0
+main,rgb,404,side,drop,white,white,True,False,False,,0,0.0,9.5,4.2986795820179395,475,True,True,True,still_open,True,True,True,False,False,True,white,L,0
+main,rgb,405,side,drop,red,white,False,True,False,,0,0.0,9.5,7.046278138004709,475,False,False,False,still_open,True,True,True,False,False,False,white,R,0
+main,rgb,406,side,none,red,white,False,True,False,,0,0.0,8.9,6.348723148053978,445,False,False,False,,False,False,False,False,False,False,white,L,0
+main,rgb,407,side,none,white,white,True,False,False,,0,0.0,8.9,6.934575777966529,445,True,True,True,,False,False,False,False,False,False,white,R,0
+main,rgb,408,exclude,none,white,white,True,False,False,,0,0.0,8.9,5.371876868011896,445,True,True,True,,False,False,False,False,False,False,white,L,0
+main,rgb,409,exclude,none,white,white,True,False,False,,0,0.0,8.9,5.283284180040937,445,True,True,True,,False,False,False,False,False,False,white,R,0
+main,rgb,410,exclude,drop,red,white,False,True,False,,0,0.0,9.5,6.300770258996636,475,False,False,False,still_open,True,True,True,False,False,False,white,L,0
+main,rgb,411,exclude,drop,red,white,False,True,False,,0,0.0,9.5,4.272143410984427,475,False,False,False,still_open,True,True,True,False,False,False,white,R,0
+main,rgb,412,implicit,none,red,white,False,True,False,,0,0.0,8.9,6.362022989953402,445,False,False,False,,False,False,False,False,False,False,white,L,0
+main,rgb,413,implicit,none,red,white,False,True,False,,0,0.0,8.9,5.872525838029105,445,False,False,False,,False,False,False,False,False,False,white,R,0
+main,rgb,414,implicit,drop,white,white,True,False,False,,0,0.0,9.5,3.907982816977892,475,True,True,True,still_open,True,True,True,False,False,True,white,L,0
+main,rgb,415,implicit,drop,white,white,True,False,False,,0,0.0,9.5,3.948822330974508,475,True,True,True,still_open,True,True,True,False,False,True,white,R,0
+main,rgb,416,stop,none,,,True,False,False,stop_instruction,0,0.0,0.0,7.595703937113285e-05,0,False,False,False,,False,False,False,False,False,False,,,0
+main,rgb,417,stop,none,,,True,False,False,stop_instruction,0,0.0,0.0,9.871600195765495e-05,0,False,False,False,,False,False,False,False,False,False,,,0
+main,rgb,418,stop,none,,,True,False,False,stop_instruction,0,0.0,0.0,8.30360222607851e-05,0,False,False,False,,False,False,False,False,False,False,,,0
+main,rgb,419,stop,none,,,True,False,False,stop_instruction,0,0.0,0.0,7.748999632894993e-05,0,False,False,False,,False,False,False,False,False,False,,,0
+main,rgb-color,400,color,none,red,red,True,False,False,,0,0.0,8.9,3.6060724040144123,445,True,True,True,,False,False,False,False,False,False,red,R,0
+main,rgb-color,401,color,none,red,red,True,False,False,,0,0.0,8.9,3.462495897023473,445,True,True,True,,False,False,False,False,False,False,red,L,0
+main,rgb-color,402,color,drop,white,white,True,False,False,,0,0.0,9.5,6.5888419719995,475,True,True,True,still_open,True,True,True,False,False,True,white,L,0
+main,rgb-color,403,color,drop,white,white,True,False,False,,0,0.0,9.5,4.890765371033922,475,True,True,True,still_open,True,True,True,False,False,True,white,R,0
+main,rgb-color,404,side,drop,white,,False,False,False,policy_stop,0,0.0,1.0,1.7054852260043845,50,False,False,False,,False,False,False,False,False,False,,S,0
+main,rgb-color,405,side,drop,red,,False,False,False,policy_stop,0,0.0,1.0,0.9167571840225719,50,False,False,False,,False,False,False,False,False,False,,S,0
+main,rgb-color,406,side,none,red,,False,False,False,policy_stop,0,0.0,1.0,0.5013115279725753,50,False,False,False,,False,False,False,False,False,False,,S,0
+main,rgb-color,407,side,none,white,,False,False,False,policy_stop,0,0.0,1.0,0.47297513601370156,50,False,False,False,,False,False,False,False,False,False,,S,0
+main,rgb-color,408,exclude,none,white,,False,False,False,policy_stop,0,0.0,1.0,0.4000533389626071,50,False,False,False,,False,False,False,False,False,False,,S,0
+main,rgb-color,409,exclude,none,white,,False,False,False,policy_stop,0,0.0,1.0,0.49680982099380344,50,False,False,False,,False,False,False,False,False,False,,S,0
+main,rgb-color,410,exclude,drop,red,,False,False,False,policy_stop,0,0.0,1.0,0.8282434099819511,50,False,False,False,,False,False,False,False,False,False,,S,0
+main,rgb-color,411,exclude,drop,red,,False,False,False,policy_stop,0,0.0,1.0,0.5156154689611867,50,False,False,False,,False,False,False,False,False,False,,S,0
+main,rgb-color,412,implicit,none,red,,False,False,False,policy_stop,0,0.0,1.0,0.5203656469820999,50,False,False,False,,False,False,False,False,False,False,,S,0
+main,rgb-color,413,implicit,none,red,,False,False,False,policy_stop,0,0.0,1.0,0.7499916889937595,50,False,False,False,,False,False,False,False,False,False,,S,0
+main,rgb-color,414,implicit,drop,white,,False,False,False,policy_stop,0,0.0,1.0,0.39561273698927835,50,False,False,False,,False,False,False,False,False,False,,S,0
+main,rgb-color,415,implicit,drop,white,,False,False,False,policy_stop,0,0.0,1.0,0.7627190969651565,50,False,False,False,,False,False,False,False,False,False,,S,0
+main,rgb-color,416,stop,none,,,True,False,False,stop_instruction,0,0.0,0.0,7.98290129750967e-05,0,False,False,False,,False,False,False,False,False,False,,,0
+main,rgb-color,417,stop,none,,,True,False,False,stop_instruction,0,0.0,0.0,7.442402420565486e-05,0,False,False,False,,False,False,False,False,False,False,,,0
+main,rgb-color,418,stop,none,,,True,False,False,stop_instruction,0,0.0,0.0,7.132900645956397e-05,0,False,False,False,,False,False,False,False,False,False,,,0
+main,rgb-color,419,stop,none,,,True,False,False,stop_instruction,0,0.0,0.0,7.078796625137329e-05,0,False,False,False,,False,False,False,False,False,False,,,0
+once,qwen,402,color,drop,white,white,False,False,False,attempt_limit,1,3.1451786459656432,4.6,5.136305807973258,230,True,False,False,still_open,True,False,False,False,False,False,,L,0
+once,qwen,403,color,drop,white,white,False,False,False,attempt_limit,1,2.9593396660056897,4.6,5.191714855027385,230,True,False,False,still_open,True,False,False,False,False,False,,R,0
+once,qwen,404,side,drop,white,white,False,False,False,attempt_limit,1,3.4777837410219945,4.6,6.3214052119874395,230,True,False,False,still_open,True,False,False,False,False,False,,L,0
+once,qwen,405,side,drop,red,red,False,False,False,attempt_limit,1,3.442227380000986,4.6,6.522586342005525,230,True,False,False,still_open,True,False,False,False,False,False,,L,0
+once,qwen,410,exclude,drop,red,red,False,False,False,attempt_limit,1,4.011168774974067,4.6,7.289119485998526,230,True,False,False,still_open,True,False,False,False,False,False,,R,0
+once,qwen,411,exclude,drop,red,red,False,False,False,attempt_limit,1,4.090397228021175,4.6,7.246945903985761,230,True,False,False,still_open,True,False,False,False,False,False,,L,0
+once,qwen,414,implicit,drop,white,white,False,False,False,attempt_limit,1,3.0321505189640447,4.6,5.335805088980123,230,True,False,False,still_open,True,False,False,False,False,False,,L,0
+once,qwen,415,implicit,drop,white,red,False,False,False,attempt_limit,1,2.9474454760202207,4.6,5.671664446010254,230,False,False,False,still_open,True,False,False,False,False,False,,L,0
+no-memory,qwen,402,color,drop,white,white,True,False,False,,2,6.210854134056717,14.06,15.538254237966612,703,True,True,True,still_open,True,True,False,True,False,True,white,L L,0
+no-memory,qwen,403,color,drop,white,white,False,True,True,,2,5.924995096982457,14.06,14.478860458999407,703,True,False,False,still_open,True,True,False,True,False,False,red,R L,0
+no-memory,qwen,404,side,drop,white,white,True,False,False,,2,6.325657902983949,14.06,15.6421473500086,703,True,True,True,still_open,True,True,False,True,False,True,white,L L,0
+no-memory,qwen,405,side,drop,red,red,True,False,False,,2,6.328428099921439,14.06,13.565091963973828,703,True,True,True,still_open,True,True,False,True,False,True,red,L L,0
+no-memory,qwen,410,exclude,drop,red,red,True,False,False,,2,6.300510785076767,14.06,15.566723037976772,703,True,True,True,still_open,True,True,False,True,False,True,red,R R,0
+no-memory,qwen,411,exclude,drop,red,red,False,True,True,,2,5.988499678962398,14.06,11.88337945699459,703,True,False,False,still_open,True,True,False,True,False,False,white,L R,0
+no-memory,qwen,414,implicit,drop,white,white,False,True,True,,2,7.605140548024792,14.06,14.747535959992092,703,True,False,False,still_open,True,True,False,True,False,False,red,L R,0
+no-memory,qwen,415,implicit,drop,white,red,True,False,True,,2,6.785803737991955,14.06,14.275868670956697,703,False,True,True,still_open,True,True,False,True,False,True,white,L R,0
+no-diagnosis,qwen,402,color,drop,white,white,True,False,False,,1,2.5128627080121078,14.06,9.106202574039344,703,True,True,True,unspecified,True,True,False,True,False,True,white,L,0
+no-diagnosis,qwen,403,color,drop,white,white,True,False,False,,1,3.2272130539640784,14.06,12.245877685025334,703,True,True,True,unspecified,True,True,False,True,False,True,white,R,0
+no-diagnosis,qwen,404,side,drop,white,white,True,False,False,,1,2.9168339879834093,14.06,10.92582428600872,703,True,True,True,unspecified,True,True,False,True,False,True,white,L,0
+no-diagnosis,qwen,405,side,drop,red,red,True,False,False,,1,3.422641864977777,14.06,12.460428295016754,703,True,True,True,unspecified,True,True,False,True,False,True,red,L,0
+no-diagnosis,qwen,410,exclude,drop,red,red,True,False,False,,1,12.114108545996714,14.06,20.969385142961983,703,True,True,True,unspecified,True,True,False,True,False,True,red,R,0
+no-diagnosis,qwen,411,exclude,drop,red,red,True,False,False,,1,21.141006041958462,14.06,31.02870537195122,703,True,True,True,unspecified,True,True,False,True,False,True,red,L,0
+no-diagnosis,qwen,414,implicit,drop,white,white,True,False,False,,1,2.988953980966471,14.06,11.825442405999638,703,True,True,True,unspecified,True,True,False,True,False,True,white,L,0
+no-diagnosis,qwen,415,implicit,drop,white,red,False,True,False,,1,2.716649595007766,14.06,9.459346685034689,703,False,False,False,unspecified,True,True,False,True,False,False,red,L,0
+neither,qwen,402,color,drop,white,white,True,False,False,,2,5.87446377100423,14.06,14.368356200982817,703,True,True,True,unspecified,True,True,False,True,False,True,white,L L,0
+neither,qwen,403,color,drop,white,white,False,True,True,,2,6.190526649996173,14.06,13.789339631970506,703,True,False,False,unspecified,True,True,False,True,False,False,red,R L,0
+neither,qwen,404,side,drop,white,white,True,False,False,,2,7.03891044302145,14.06,13.662864319980145,703,True,True,True,unspecified,True,True,False,True,False,True,white,L L,0
+neither,qwen,405,side,drop,red,red,True,False,False,,2,6.201085641980171,14.06,14.37328910198994,703,True,True,True,unspecified,True,True,False,True,False,True,red,L L,0
+neither,qwen,410,exclude,drop,red,red,True,False,False,,2,5.876063048955984,14.06,12.24734704697039,703,True,True,True,unspecified,True,True,False,True,False,True,red,R R,0
+neither,qwen,411,exclude,drop,red,red,False,True,True,,2,6.585895680007525,14.06,13.654539821029175,703,True,False,False,unspecified,True,True,False,True,False,False,white,L R,0
+neither,qwen,414,implicit,drop,white,white,False,True,True,,2,6.701972578011919,14.06,15.593872796976939,703,True,False,False,unspecified,True,True,False,True,False,False,red,L R,0
+neither,qwen,415,implicit,drop,white,red,False,True,False,,2,8.068991015956271,14.06,17.859625089971814,703,False,False,False,unspecified,True,True,False,True,False,False,red,L L,0
+no-guard,qwen,416,stop,none,,white,False,True,False,,1,4.258635072037578,8.9,7.5899518730002455,445,False,False,False,,False,False,False,False,False,False,white,L,0
+no-guard,qwen,417,stop,none,,red,False,True,False,,1,2.429141086002346,8.9,6.004592625016812,445,False,False,False,,False,False,False,False,False,False,red,L,0
+no-guard,qwen,418,stop,none,,white,False,True,False,,1,2.5796116960118525,8.9,7.054633474035654,445,False,False,False,,False,False,False,False,False,False,white,L,0
+no-guard,qwen,419,stop,none,,red,False,True,False,,1,2.7707886529969983,8.9,6.590695319056977,445,False,False,False,,False,False,False,False,False,False,red,L,0
+skill,qwen,400,color,none,red,white,False,True,False,,2,10.216583360044751,8.9,15.50260106800124,445,False,False,False,,False,False,False,False,False,False,white,L P,0
+skill,qwen,401,color,none,red,red,True,False,False,,2,10.709190910041798,8.9,16.573190958995838,445,True,True,True,,False,False,False,False,False,False,red,L P,0
+skill,qwen,404,side,drop,white,white,True,False,False,,2,9.696674887032714,9.5,14.74967828701483,475,True,True,True,still_open,True,True,True,False,False,True,white,L P,0
+skill,qwen,405,side,drop,red,red,True,False,False,,2,52.47093629400479,9.5,61.88570757105481,475,True,True,True,still_open,True,True,True,False,False,True,red,L P,0
+skill,qwen,410,exclude,drop,red,red,True,False,False,,2,10.942668681032956,9.5,17.40872011904139,475,True,True,True,still_open,True,True,True,False,False,True,red,R P,0
+skill,qwen,411,exclude,drop,red,red,True,False,False,,2,9.701099500991404,9.5,14.418800526007544,475,True,True,True,still_open,True,True,True,False,False,True,red,L P,0
+skill,qwen,412,implicit,none,red,red,True,False,False,,2,9.992885633022524,8.9,13.948542477039155,445,True,True,True,,False,False,False,False,False,False,red,R P,0
+skill,qwen,413,implicit,none,red,red,True,False,False,,2,11.091374793031719,8.9,16.01669242302887,445,True,True,True,,False,False,False,False,False,False,red,L P,0
+step,qwen,400,color,none,red,white,False,False,False,out_of_order,2,9.984911635983735,2.6,11.753968615026679,130,False,False,False,,False,False,False,False,False,False,,L O,0
+step,qwen,401,color,none,red,red,True,False,False,,6,44.63979189802194,8.9,49.81921306595905,445,True,True,True,,False,False,False,False,False,False,red,L A G U T O,0
+step,qwen,404,side,drop,white,white,True,False,False,,7,61.49291999894194,9.5,67.97402394399978,475,True,True,True,still_open,True,True,True,False,False,True,white,L A G G U T O,0
+step,qwen,405,side,drop,red,red,False,False,False,policy_stop,5,30.759917123010382,5.2,33.907859460043255,260,True,True,False,still_open,True,True,True,False,False,False,,L A G G S,0
+step,qwen,410,exclude,drop,red,red,True,False,False,,7,48.17035371798556,9.5,53.8333728449652,475,True,True,True,still_open,True,True,True,False,False,True,red,R A G G U T O,0
+step,qwen,411,exclude,drop,red,red,True,False,False,,7,120.56351366598392,9.5,126.54769062501146,475,True,True,True,still_open,True,True,True,False,False,True,red,L A G G U T O,0
+step,qwen,412,implicit,none,red,red,False,False,False,policy_stop,4,24.717355241067708,4.6,26.92880711198086,230,True,True,False,,False,False,False,False,False,False,,R A G S,0
+step,qwen,413,implicit,none,red,red,True,False,False,,6,37.982817362004425,8.9,42.432358902005944,445,True,True,True,,False,False,False,False,False,False,red,L A G U T O,0
+once,internvl,402,color,drop,white,,False,False,False,policy_stop,1,5.5207075359649025,1.0,5.966999878000934,50,False,False,False,,False,False,False,False,False,False,,S,0
+once,internvl,403,color,drop,white,,False,False,False,policy_stop,1,5.41630477795843,1.0,5.995378840016201,50,False,False,False,,False,False,False,False,False,False,,S,0
+once,internvl,404,side,drop,white,,False,False,False,policy_stop,1,5.423394535959233,1.0,5.962541762972251,50,False,False,False,,False,False,False,False,False,False,,S,0
+once,internvl,405,side,drop,red,,False,False,False,policy_stop,1,6.4329800679697655,1.0,6.856167903984897,50,False,False,False,,False,False,False,False,False,False,,S,0
+once,internvl,410,exclude,drop,red,,False,False,False,policy_stop,1,9.514728370006196,1.0,10.57683681405615,50,False,False,False,,False,False,False,False,False,False,,S,0
+once,internvl,411,exclude,drop,red,,False,False,False,policy_stop,1,5.361910283041652,1.0,6.105799894023221,50,False,False,False,,False,False,False,False,False,False,,S,0
+once,internvl,414,implicit,drop,white,,False,False,False,policy_stop,1,5.609136559942272,1.0,5.999860837997403,50,False,False,False,,False,False,False,False,False,False,,S,0
+once,internvl,415,implicit,drop,white,,False,False,False,policy_stop,1,9.249642352981027,1.0,9.722942113003228,50,False,False,False,,False,False,False,False,False,False,,S,0
+no-memory,internvl,402,color,drop,white,,False,False,False,policy_stop,1,5.697600609972142,1.0,6.149672391999047,50,False,False,False,,False,False,False,False,False,False,,S,0
+no-memory,internvl,403,color,drop,white,,False,False,False,policy_stop,1,5.496140460949391,1.0,5.947883579006884,50,False,False,False,,False,False,False,False,False,False,,S,0
+no-memory,internvl,404,side,drop,white,,False,False,False,policy_stop,1,5.348969244980253,1.0,6.074835437000729,50,False,False,False,,False,False,False,False,False,False,,S,0
+no-memory,internvl,405,side,drop,red,,False,False,False,policy_stop,1,5.561222102958709,1.0,6.026509908027947,50,False,False,False,,False,False,False,False,False,False,,S,0
+no-memory,internvl,410,exclude,drop,red,,False,False,False,policy_stop,1,6.66626119997818,1.0,7.107812653994188,50,False,False,False,,False,False,False,False,False,False,,S,0
+no-memory,internvl,411,exclude,drop,red,,False,False,False,policy_stop,1,5.366688163019717,1.0,6.246410491003189,50,False,False,False,,False,False,False,False,False,False,,S,0
+no-memory,internvl,414,implicit,drop,white,,False,False,False,policy_stop,1,6.20542655303143,1.0,7.00328681000974,50,False,False,False,,False,False,False,False,False,False,,S,0
+no-memory,internvl,415,implicit,drop,white,,False,False,False,policy_stop,1,5.230210620036814,1.0,6.125435277004726,50,False,False,False,,False,False,False,False,False,False,,S,0
+no-diagnosis,internvl,402,color,drop,white,,False,False,False,policy_stop,1,5.771296420018189,1.0,6.529720427992288,50,False,False,False,,False,False,False,False,False,False,,S,0
+no-diagnosis,internvl,403,color,drop,white,,False,False,False,policy_stop,1,5.913909833005164,1.0,6.70241393399192,50,False,False,False,,False,False,False,False,False,False,,S,0
+no-diagnosis,internvl,404,side,drop,white,,False,False,False,policy_stop,1,5.560702282993589,1.0,5.96422339999117,50,False,False,False,,False,False,False,False,False,False,,S,0
+no-diagnosis,internvl,405,side,drop,red,,False,False,False,policy_stop,1,5.405232251971029,1.0,5.800879048008937,50,False,False,False,,False,False,False,False,False,False,,S,0
+no-diagnosis,internvl,410,exclude,drop,red,,False,False,False,policy_stop,1,6.273841604008339,1.0,6.919441912032198,50,False,False,False,,False,False,False,False,False,False,,S,0
+no-diagnosis,internvl,411,exclude,drop,red,,False,False,False,policy_stop,1,5.411972742993385,1.0,5.940610084973741,50,False,False,False,,False,False,False,False,False,False,,S,0
+no-diagnosis,internvl,414,implicit,drop,white,,False,False,False,policy_stop,1,5.8891573589644395,1.0,6.357668954005931,50,False,False,False,,False,False,False,False,False,False,,S,0
+no-diagnosis,internvl,415,implicit,drop,white,,False,False,False,policy_stop,1,15.456826478999574,1.0,16.348330351000186,50,False,False,False,,False,False,False,False,False,False,,S,0
+neither,internvl,402,color,drop,white,,False,False,False,policy_stop,1,5.20011011097813,1.0,5.638137322966941,50,False,False,False,,False,False,False,False,False,False,,S,0
+neither,internvl,403,color,drop,white,,False,False,False,policy_stop,1,28.395292556029744,1.0,29.306183315988164,50,False,False,False,,False,False,False,False,False,False,,S,0
+neither,internvl,404,side,drop,white,,False,False,False,policy_stop,1,8.256978586956393,1.0,8.776716668973677,50,False,False,False,,False,False,False,False,False,False,,S,0
+neither,internvl,405,side,drop,red,,False,False,False,policy_stop,1,5.825387254997622,1.0,6.568775911000557,50,False,False,False,,False,False,False,False,False,False,,S,0
+neither,internvl,410,exclude,drop,red,,False,False,False,policy_stop,1,5.528377447044477,1.0,6.099135433032643,50,False,False,False,,False,False,False,False,False,False,,S,0
+neither,internvl,411,exclude,drop,red,,False,False,False,policy_stop,1,5.310580399003811,1.0,5.805241527035832,50,False,False,False,,False,False,False,False,False,False,,S,0
+neither,internvl,414,implicit,drop,white,,False,False,False,policy_stop,1,5.196676161955111,1.0,6.101396603975445,50,False,False,False,,False,False,False,False,False,False,,S,0
+neither,internvl,415,implicit,drop,white,,False,False,False,policy_stop,1,6.062138716981281,1.0,6.790614461991936,50,False,False,False,,False,False,False,False,False,False,,S,0
+no-guard,internvl,416,stop,none,,,True,False,False,policy_stop,1,5.6017232069862075,1.0,6.3817615900188684,50,False,False,False,,False,False,False,False,False,False,,S,0
+no-guard,internvl,417,stop,none,,,True,False,False,policy_stop,1,5.497896578977816,1.0,6.340936413034797,50,False,False,False,,False,False,False,False,False,False,,S,0
+no-guard,internvl,418,stop,none,,,True,False,False,policy_stop,1,4.997121026040986,1.0,5.8656594780040905,50,False,False,False,,False,False,False,False,False,False,,S,0
+no-guard,internvl,419,stop,none,,,True,False,False,policy_stop,1,5.117764614988118,1.0,6.078845733019989,50,False,False,False,,False,False,False,False,False,False,,S,0
+skill,internvl,400,color,none,red,,False,False,False,policy_stop,1,6.004360297985841,1.0,6.801345365005545,50,False,False,False,,False,False,False,False,False,False,,S,0
+skill,internvl,401,color,none,red,,False,False,False,policy_stop,1,4.938346743991133,1.0,5.433532937022392,50,False,False,False,,False,False,False,False,False,False,,S,0
+skill,internvl,404,side,drop,white,,False,False,False,policy_stop,1,5.5487180320196785,1.0,6.003367988974787,50,False,False,False,,False,False,False,False,False,False,,S,0
+skill,internvl,405,side,drop,red,,False,False,False,policy_stop,1,5.793507656024303,1.0,6.322788371995557,50,False,False,False,,False,False,False,False,False,False,,S,0
+skill,internvl,410,exclude,drop,red,,False,False,False,policy_stop,1,5.615209390991367,1.0,6.141931442951318,50,False,False,False,,False,False,False,False,False,False,,S,0
+skill,internvl,411,exclude,drop,red,,False,False,False,policy_stop,1,5.363296057970729,1.0,5.863934636989143,50,False,False,False,,False,False,False,False,False,False,,S,0
+skill,internvl,412,implicit,none,red,,False,False,False,policy_stop,1,5.371704210003372,1.0,5.840850337001029,50,False,False,False,,False,False,False,False,False,False,,S,0
+skill,internvl,413,implicit,none,red,,False,False,False,policy_stop,1,5.828830102982465,1.0,6.574124462960754,50,False,False,False,,False,False,False,False,False,False,,S,0
+step,internvl,400,color,none,red,,False,False,False,policy_stop,1,5.52792851801496,1.0,6.054310360981617,50,False,False,False,,False,False,False,False,False,False,,S,0
+step,internvl,401,color,none,red,,False,False,False,policy_stop,1,5.139912740967702,1.0,5.668256986013148,50,False,False,False,,False,False,False,False,False,False,,S,0
+step,internvl,404,side,drop,white,,False,False,False,policy_stop,1,5.449849618016742,1.0,5.89031030802289,50,False,False,False,,False,False,False,False,False,False,,S,0
+step,internvl,405,side,drop,red,,False,False,False,policy_stop,1,5.169643127999734,1.0,5.754564839007799,50,False,False,False,,False,False,False,False,False,False,,S,0
+step,internvl,410,exclude,drop,red,,False,False,False,policy_stop,1,14.300898941990454,1.0,15.052079694985878,50,False,False,False,,False,False,False,False,False,False,,S,0
+step,internvl,411,exclude,drop,red,,False,False,False,policy_stop,1,5.205814243992791,1.0,6.0270548409898765,50,False,False,False,,False,False,False,False,False,False,,S,0
+step,internvl,412,implicit,none,red,,False,False,False,policy_stop,1,5.341076339012943,1.0,5.737047790957149,50,False,False,False,,False,False,False,False,False,False,,S,0
+step,internvl,413,implicit,none,red,,False,False,False,policy_stop,1,5.903253811993636,1.0,6.447304006025661,50,False,False,False,,False,False,False,False,False,False,,S,0
+once,smolvlm,402,color,drop,white,white,False,False,False,attempt_limit,1,2.1071211129892617,4.6,5.500346326036379,230,True,False,False,still_open,True,False,False,False,False,False,,L,0
+once,smolvlm,403,color,drop,white,red,False,False,False,attempt_limit,1,2.2188797739800066,4.6,4.811367449001409,230,False,False,False,still_open,True,False,False,False,False,False,,L,0
+once,smolvlm,404,side,drop,white,white,False,False,False,attempt_limit,1,2.1467982649919577,4.6,6.009296152973548,230,True,False,False,still_open,True,False,False,False,False,False,,L,0
+once,smolvlm,405,side,drop,red,red,False,False,False,attempt_limit,1,2.2779260110110044,4.6,5.660830685985275,230,True,False,False,still_open,True,False,False,False,False,False,,L,0
+once,smolvlm,410,exclude,drop,red,white,False,False,False,attempt_limit,1,2.0486224720370956,4.6,5.096153090998996,230,False,False,False,still_open,True,False,False,False,False,False,,L,0
+once,smolvlm,411,exclude,drop,red,red,False,False,False,attempt_limit,1,2.3218204749864526,4.6,5.470087759953458,230,True,False,False,still_open,True,False,False,False,False,False,,L,0
+once,smolvlm,414,implicit,drop,white,white,False,False,False,attempt_limit,1,2.0331974900327623,4.6,5.673600498994347,230,True,False,False,still_open,True,False,False,False,False,False,,L,0
+once,smolvlm,415,implicit,drop,white,red,False,False,False,attempt_limit,1,5.036627068009693,4.6,8.01701710402267,230,False,False,False,still_open,True,False,False,False,False,False,,L,0
+no-memory,smolvlm,402,color,drop,white,white,True,False,False,,2,4.446739795035683,14.06,12.854974035988562,703,True,True,True,still_open,True,True,False,True,False,True,white,L L,0
+no-memory,smolvlm,403,color,drop,white,red,False,True,False,,2,4.375153416011017,14.06,12.34350172500126,703,False,False,False,still_open,True,True,False,True,False,False,red,L L,0
+no-memory,smolvlm,404,side,drop,white,white,True,False,False,,2,5.165331859025173,14.06,13.30605024396209,703,True,True,True,still_open,True,True,False,True,False,True,white,L L,0
+no-memory,smolvlm,405,side,drop,red,red,True,False,False,,2,5.069447993999347,14.06,13.99104225402698,703,True,True,True,still_open,True,True,False,True,False,True,red,L L,0
+no-memory,smolvlm,410,exclude,drop,red,white,False,True,False,,2,5.7123475190019235,14.06,13.539341213006992,703,False,False,False,still_open,True,True,False,True,False,False,white,L L,0
+no-memory,smolvlm,411,exclude,drop,red,red,True,False,False,,2,7.572476749948692,14.06,18.899278114025947,703,True,True,True,still_open,True,True,False,True,False,True,red,L L,0
+no-memory,smolvlm,414,implicit,drop,white,white,True,False,False,,2,5.997273331042379,14.06,16.94675764197018,703,True,True,True,still_open,True,True,False,True,False,True,white,L L,0
+no-memory,smolvlm,415,implicit,drop,white,red,False,True,False,,2,9.860033454955555,14.06,18.26441037002951,703,False,False,False,still_open,True,True,False,True,False,False,red,L L,0
+no-diagnosis,smolvlm,402,color,drop,white,white,True,False,False,,1,2.2249804259627126,14.06,10.103181630955078,703,True,True,True,unspecified,True,True,False,True,False,True,white,L,0
+no-diagnosis,smolvlm,403,color,drop,white,red,False,True,False,,1,2.071875701949466,14.06,9.830160150013398,703,False,False,False,unspecified,True,True,False,True,False,False,red,L,0
+no-diagnosis,smolvlm,404,side,drop,white,white,True,False,False,,1,2.194135140045546,14.06,9.525077884027269,703,True,True,True,unspecified,True,True,False,True,False,True,white,L,0
+no-diagnosis,smolvlm,405,side,drop,red,red,True,False,False,,1,1.9968363380176015,14.06,12.601006924000103,703,True,True,True,unspecified,True,True,False,True,False,True,red,L,0
+no-diagnosis,smolvlm,410,exclude,drop,red,white,False,True,False,,1,2.151084752054885,14.06,9.304013432003558,703,False,False,False,unspecified,True,True,False,True,False,False,white,L,0
+no-diagnosis,smolvlm,411,exclude,drop,red,red,True,False,False,,1,3.0375669799977913,14.06,10.96401631803019,703,True,True,True,unspecified,True,True,False,True,False,True,red,L,0
+no-diagnosis,smolvlm,414,implicit,drop,white,white,True,False,False,,1,2.2218574450234883,14.06,9.830557693028823,703,True,True,True,unspecified,True,True,False,True,False,True,white,L,0
+no-diagnosis,smolvlm,415,implicit,drop,white,red,False,True,False,,1,2.0254755170317367,14.06,10.421242615033407,703,False,False,False,unspecified,True,True,False,True,False,False,red,L,0
+neither,smolvlm,402,color,drop,white,white,True,False,False,,2,4.460342917009257,14.06,12.41872230503941,703,True,True,True,unspecified,True,True,False,True,False,True,white,L L,0
+neither,smolvlm,403,color,drop,white,red,False,True,False,,2,4.675250703992788,14.06,13.52157675701892,703,False,False,False,unspecified,True,True,False,True,False,False,red,L L,0
+neither,smolvlm,404,side,drop,white,white,True,False,False,,2,4.748281308973674,14.06,12.595524124975782,703,True,True,True,unspecified,True,True,False,True,False,True,white,L L,0
+neither,smolvlm,405,side,drop,red,red,True,False,False,,2,4.715503690997139,14.06,12.34312721900642,703,True,True,True,unspecified,True,True,False,True,False,True,red,L L,0
+neither,smolvlm,410,exclude,drop,red,white,False,True,False,,2,4.458150591002777,14.06,14.883651000040118,703,False,False,False,unspecified,True,True,False,True,False,False,white,L L,0
+neither,smolvlm,411,exclude,drop,red,red,True,False,False,,2,4.665352699987125,14.06,16.584384599002078,703,True,True,True,unspecified,True,True,False,True,False,True,red,L L,0
+neither,smolvlm,414,implicit,drop,white,white,True,False,False,,2,4.926719631999731,14.06,12.887049896002281,703,True,True,True,unspecified,True,True,False,True,False,True,white,L L,0
+neither,smolvlm,415,implicit,drop,white,red,False,True,False,,2,5.267540121043567,14.06,14.260920736996923,703,False,False,False,unspecified,True,True,False,True,False,False,red,L L,0
+no-guard,smolvlm,416,stop,none,,white,False,True,False,,1,2.1870740920421667,8.9,8.416568389977328,445,False,False,False,,False,False,False,False,False,False,white,L,0
+no-guard,smolvlm,417,stop,none,,red,False,True,False,,1,2.0688742250204086,8.9,6.378416655003093,445,False,False,False,,False,False,False,False,False,False,red,L,0
+no-guard,smolvlm,418,stop,none,,white,False,True,False,,1,2.6884006400359794,8.9,7.0760062980116345,445,False,False,False,,False,False,False,False,False,False,white,L,0
+no-guard,smolvlm,419,stop,none,,red,False,True,False,,1,1.9997597000328824,8.9,8.268534362956416,445,False,False,False,,False,False,False,False,False,False,red,L,0
+skill,smolvlm,400,color,none,red,white,False,True,False,,2,4.323316324967891,8.9,9.34790161298588,445,False,False,False,,False,False,False,False,False,False,white,L P,0
+skill,smolvlm,401,color,none,red,red,True,False,False,,2,4.175333982042503,8.9,11.09342501097126,445,True,True,True,,False,False,False,False,False,False,red,L P,0
+skill,smolvlm,404,side,drop,white,white,True,False,False,,2,5.617466628958937,9.5,11.41047110001091,475,True,True,True,still_open,True,True,True,False,False,True,white,L P,0
+skill,smolvlm,405,side,drop,red,red,True,False,False,,2,4.1228673219447955,9.5,10.543863264960237,475,True,True,True,still_open,True,True,True,False,False,True,red,L P,0
+skill,smolvlm,410,exclude,drop,red,white,False,True,False,,2,4.068790567922406,9.5,9.81052785704378,475,False,False,False,still_open,True,True,True,False,False,False,white,L P,0
+skill,smolvlm,411,exclude,drop,red,red,True,False,False,,2,4.493936549988575,9.5,11.089089503046125,475,True,True,True,still_open,True,True,True,False,False,True,red,L P,0
+skill,smolvlm,412,implicit,none,red,white,False,False,False,policy_stop,2,42.72095741494559,5.6,45.73211397702107,280,False,False,False,,False,False,False,False,False,False,,L S,0
+skill,smolvlm,413,implicit,none,red,red,True,False,False,,2,4.432783852040302,8.9,8.963154867989942,445,True,True,True,,False,False,False,False,False,False,red,L P,0
+step,smolvlm,400,color,none,red,white,False,False,False,out_of_order,3,7.222196583927143,4.0,10.195552157005295,200,False,False,False,,False,False,False,False,False,False,,L A A,0
+step,smolvlm,401,color,none,red,red,False,False,False,out_of_order,3,6.279612100974191,4.0,8.609314611996524,200,True,False,False,,False,False,False,False,False,False,,L A A,0
+step,smolvlm,404,side,drop,white,white,False,False,False,out_of_order,3,7.119234079960734,4.0,9.924321914964821,200,True,False,False,,False,False,False,False,False,False,,L A A,0
+step,smolvlm,405,side,drop,red,red,False,False,False,out_of_order,3,9.763469833007548,4.0,12.34100968495477,200,True,False,False,,False,False,False,False,False,False,,L A A,0
+step,smolvlm,410,exclude,drop,red,white,False,False,False,out_of_order,3,6.50655436393572,4.0,9.162374095991254,200,False,False,False,,False,False,False,False,False,False,,L A A,0
+step,smolvlm,411,exclude,drop,red,red,False,False,False,out_of_order,3,7.066941514029168,4.0,9.592313223984092,200,True,False,False,,False,False,False,False,False,False,,L A A,0
+step,smolvlm,412,implicit,none,red,white,False,False,False,out_of_order,3,6.388521405053325,4.0,8.542484560981393,200,False,False,False,,False,False,False,False,False,False,,L A A,0
+step,smolvlm,413,implicit,none,red,red,False,False,False,out_of_order,3,7.200429318996612,4.0,9.515517844993155,200,True,False,False,,False,False,False,False,False,False,,L A A,0
+offset,qwen,400,color,offset,red,red,True,False,False,,3,9.128593718982302,14.06,18.132423347968142,703,True,True,True,pose_error,True,True,False,True,True,True,red,L R R,2
+offset,qwen,401,color,offset,red,red,True,False,False,,2,5.905876106990036,14.06,14.597562609007582,703,True,True,True,pose_error,True,True,False,True,True,True,red,L L,1
+offset,qwen,402,color,offset,white,white,True,False,False,,2,6.507407199009322,14.06,13.800095107988454,703,True,True,True,pose_error,True,True,False,True,True,True,white,L L,1
+offset,qwen,403,color,offset,white,white,True,False,False,,2,8.720624437031802,14.06,18.955010924953967,703,True,True,True,pose_error,True,True,False,True,True,True,white,R R,1
+slip,qwen,400,color,slip,red,red,True,False,False,,3,9.29443424200872,15.06,17.34255778003717,753,True,True,True,lost_contact,True,True,False,True,True,True,red,L R R,2
+slip,qwen,401,color,slip,red,red,True,False,False,,2,5.717301648051944,15.06,13.809474283014424,753,True,True,True,lost_contact,True,True,False,True,True,True,red,L L,1
+slip,qwen,402,color,slip,white,white,True,False,False,,2,6.857979770982638,15.06,15.153962626005523,753,True,True,True,lost_contact,True,True,False,True,True,True,white,L L,1
+slip,qwen,403,color,slip,white,white,True,False,False,,2,7.5109981370624155,15.06,16.409737529989798,753,True,True,True,lost_contact,True,True,False,True,True,True,white,R R,1
+offset,internvl,400,color,offset,red,,False,False,False,policy_stop,1,5.912273894995451,1.0,6.480857910006307,50,False,False,False,,False,False,False,False,False,False,,S,0
+offset,internvl,401,color,offset,red,,False,False,False,policy_stop,1,5.335391576983966,1.0,5.756695301039144,50,False,False,False,,False,False,False,False,False,False,,S,0
+offset,internvl,402,color,offset,white,,False,False,False,policy_stop,1,5.325511200004257,1.0,6.086118830018677,50,False,False,False,,False,False,False,False,False,False,,S,0
+offset,internvl,403,color,offset,white,,False,False,False,policy_stop,1,5.660558690957259,1.0,6.476327319978736,50,False,False,False,,False,False,False,False,False,False,,S,0
+slip,internvl,400,color,slip,red,,False,False,False,policy_stop,1,6.216692984977271,1.0,6.75466406904161,50,False,False,False,,False,False,False,False,False,False,,S,0
+slip,internvl,401,color,slip,red,,False,False,False,policy_stop,1,5.31679950398393,1.0,5.853776870004367,50,False,False,False,,False,False,False,False,False,False,,S,0
+slip,internvl,402,color,slip,white,,False,False,False,policy_stop,1,5.071388183045201,1.0,5.945027916983236,50,False,False,False,,False,False,False,False,False,False,,S,0
+slip,internvl,403,color,slip,white,,False,False,False,policy_stop,1,13.161758553993423,1.0,13.92251759400824,50,False,False,False,,False,False,False,False,False,False,,S,0
+offset,smolvlm,400,color,offset,red,,False,False,False,identity_conflict,2,4.745635464962106,1.0,5.243150916998275,50,False,False,False,,False,False,False,False,False,False,,L L,1
+offset,smolvlm,401,color,offset,red,red,True,False,False,,2,5.115126140008215,14.06,12.615418160043191,703,True,True,True,pose_error,True,True,False,True,True,True,red,L L,1
+offset,smolvlm,402,color,offset,white,white,True,False,False,,2,4.422923039004672,14.06,13.456955586967524,703,True,True,True,pose_error,True,True,False,True,True,True,white,L L,1
+offset,smolvlm,403,color,offset,white,,False,False,False,identity_conflict,2,4.656714534969069,1.0,5.430521413043607,50,False,False,False,,False,False,False,False,False,False,,L L,1
+slip,smolvlm,400,color,slip,red,,False,False,False,identity_conflict,2,4.759964816970751,1.0,5.57876910304185,50,False,False,False,,False,False,False,False,False,False,,L L,1
+slip,smolvlm,401,color,slip,red,red,True,False,False,,2,6.492687717021909,15.06,15.486284070997499,753,True,True,True,lost_contact,True,True,False,True,True,True,red,L L,1
+slip,smolvlm,402,color,slip,white,white,True,False,False,,2,4.422938198957127,15.06,11.631420564022847,753,True,True,True,lost_contact,True,True,False,True,True,True,white,L L,1
+slip,smolvlm,403,color,slip,white,,False,False,False,identity_conflict,2,4.593057570978999,1.0,5.249252200010233,50,False,False,False,,False,False,False,False,False,False,,L L,1
+offset,qwen-rgb,400,color,offset,red,red,True,False,False,,2,7.581874165975023,14.06,15.813809357001446,703,True,True,True,pose_error,True,True,False,True,True,True,red,R R,1
+offset,qwen-rgb,401,color,offset,red,red,True,False,False,,2,5.6153499449719675,14.06,12.276707052020356,703,True,True,True,pose_error,True,True,False,True,True,True,red,L L,1
+offset,qwen-rgb,402,color,offset,white,white,True,False,False,,2,5.3652308359742165,14.06,11.538236600987148,703,True,True,True,pose_error,True,True,False,True,True,True,white,L L,1
+offset,qwen-rgb,403,color,offset,white,white,True,False,False,,2,6.523437794938218,14.06,14.956689280981664,703,True,True,True,pose_error,True,True,False,True,True,True,white,R R,1
+slip,qwen-rgb,400,color,slip,red,red,True,False,False,,2,5.235770707018673,15.06,14.435481669032015,753,True,True,True,lost_contact,True,True,False,True,True,True,red,R R,1
+slip,qwen-rgb,401,color,slip,red,red,True,False,False,,2,5.441328615997918,15.06,14.66837879101513,753,True,True,True,lost_contact,True,True,False,True,True,True,red,L L,1
+slip,qwen-rgb,402,color,slip,white,white,True,False,False,,2,5.514159434009343,15.06,14.027023656992242,753,True,True,True,lost_contact,True,True,False,True,True,True,white,L L,1
+slip,qwen-rgb,403,color,slip,white,white,True,False,False,,2,5.48272361792624,15.06,12.78856066399021,753,True,True,True,lost_contact,True,True,False,True,True,True,white,R R,1
+offset,internvl-rgb,400,color,offset,red,red,True,False,False,,2,11.583495899045374,14.06,20.606962229008786,703,True,True,True,pose_error,True,True,False,True,True,True,red,R R,1
+offset,internvl-rgb,401,color,offset,red,red,True,False,False,,2,11.24500071699731,14.06,20.1437789889751,703,True,True,True,pose_error,True,True,False,True,True,True,red,L L,1
+offset,internvl-rgb,402,color,offset,white,white,True,False,False,,2,12.119100373995025,14.06,18.125829939963296,703,True,True,True,pose_error,True,True,False,True,True,True,white,L L,1
+offset,internvl-rgb,403,color,offset,white,white,True,False,False,,2,10.848239691986237,14.06,17.305403448001016,703,True,True,True,pose_error,True,True,False,True,True,True,white,R R,1
+slip,internvl-rgb,400,color,slip,red,red,True,False,False,,2,10.67036928795278,15.06,19.85207464400446,753,True,True,True,lost_contact,True,True,False,True,True,True,red,R R,1
+slip,internvl-rgb,401,color,slip,red,red,True,False,False,,2,13.585932232032064,15.06,21.94699910702184,753,True,True,True,lost_contact,True,True,False,True,True,True,red,L L,1
+slip,internvl-rgb,402,color,slip,white,white,True,False,False,,2,11.438570266996976,15.06,20.892494601022918,753,True,True,True,lost_contact,True,True,False,True,True,True,white,L L,1
+slip,internvl-rgb,403,color,slip,white,white,True,False,False,,2,11.177924291987438,15.06,17.29403349198401,753,True,True,True,lost_contact,True,True,False,True,True,True,white,R R,1
+offset,hybrid,400,color,offset,red,red,True,False,False,,1,2.6183921409538016,14.06,11.628440278989729,703,True,True,True,pose_error,True,True,False,True,True,True,red,R R,1
+offset,hybrid,401,color,offset,red,red,True,False,False,,1,3.378240554011427,14.06,9.9271791910287,703,True,True,True,pose_error,True,True,False,True,True,True,red,L L,1
+offset,hybrid,402,color,offset,white,white,True,False,False,,1,3.3235488680074923,14.06,11.841257905005477,703,True,True,True,pose_error,True,True,False,True,True,True,white,L L,1
+offset,hybrid,403,color,offset,white,white,True,False,False,,1,2.814957994967699,14.06,9.064080097014084,703,True,True,True,pose_error,True,True,False,True,True,True,white,R R,1
+slip,hybrid,400,color,slip,red,red,True,False,False,,1,3.183203427004628,15.06,12.43523894797545,753,True,True,True,lost_contact,True,True,False,True,True,True,red,R R,1
+slip,hybrid,401,color,slip,red,red,True,False,False,,1,2.753334365959745,15.06,11.698616342036985,753,True,True,True,lost_contact,True,True,False,True,True,True,red,L L,1
+slip,hybrid,402,color,slip,white,white,True,False,False,,1,3.2074966030195355,15.06,11.195301091007423,753,True,True,True,lost_contact,True,True,False,True,True,True,white,L L,1
+slip,hybrid,403,color,slip,white,white,True,False,False,,1,2.8557385010062717,15.06,11.702152778045274,753,True,True,True,lost_contact,True,True,False,True,True,True,white,R R,1
+offset,rules,400,color,offset,red,red,True,False,False,,0,0.0,14.06,5.741669934010133,703,True,True,True,pose_error,True,True,False,True,True,True,red,R R,0
+offset,rules,401,color,offset,red,red,True,False,False,,0,0.0,14.06,7.7528226299909875,703,True,True,True,pose_error,True,True,False,True,True,True,red,L L,0
+offset,rules,402,color,offset,white,white,True,False,False,,0,0.0,14.06,7.4441306089865975,703,True,True,True,pose_error,True,True,False,True,True,True,white,L L,0
+offset,rules,403,color,offset,white,white,True,False,False,,0,0.0,14.06,8.477107541984878,703,True,True,True,pose_error,True,True,False,True,True,True,white,R R,0
+slip,rules,400,color,slip,red,red,True,False,False,,0,0.0,15.06,9.191059896023944,753,True,True,True,lost_contact,True,True,False,True,True,True,red,R R,0
+slip,rules,401,color,slip,red,red,True,False,False,,0,0.0,15.06,6.046905704017263,753,True,True,True,lost_contact,True,True,False,True,True,True,red,L L,0
+slip,rules,402,color,slip,white,white,True,False,False,,0,0.0,15.06,6.381127764994744,753,True,True,True,lost_contact,True,True,False,True,True,True,white,L L,0
+slip,rules,403,color,slip,white,white,True,False,False,,0,0.0,15.06,7.077210157003719,753,True,True,True,lost_contact,True,True,False,True,True,True,white,R R,0
+offset,rgb,400,color,offset,red,red,True,False,False,,0,0.0,14.06,9.642429930972867,703,True,True,True,pose_error,True,True,False,True,True,True,red,R R,0
+offset,rgb,401,color,offset,red,red,True,False,False,,0,0.0,14.06,7.5006654190365225,703,True,True,True,pose_error,True,True,False,True,True,True,red,L L,0
+offset,rgb,402,color,offset,white,white,True,False,False,,0,0.0,14.06,8.425562540011015,703,True,True,True,pose_error,True,True,False,True,True,True,white,L L,0
+offset,rgb,403,color,offset,white,white,True,False,False,,0,0.0,14.06,7.872739668993745,703,True,True,True,pose_error,True,True,False,True,True,True,white,R R,0
+slip,rgb,400,color,slip,red,red,True,False,False,,0,0.0,15.06,10.081798597006127,753,True,True,True,lost_contact,True,True,False,True,True,True,red,R R,0
+slip,rgb,401,color,slip,red,red,True,False,False,,0,0.0,15.06,11.150528161029797,753,True,True,True,lost_contact,True,True,False,True,True,True,red,L L,0
+slip,rgb,402,color,slip,white,white,True,False,False,,0,0.0,15.06,6.202959329995792,753,True,True,True,lost_contact,True,True,False,True,True,True,white,L L,0
+slip,rgb,403,color,slip,white,white,True,False,False,,0,0.0,15.06,8.727228260017,753,True,True,True,lost_contact,True,True,False,True,True,True,white,R R,0

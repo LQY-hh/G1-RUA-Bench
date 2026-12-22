@@ -1,0 +1,63 @@
+{
+  "calls": [
+    {
+      "policy": "qwen",
+      "seed": 400,
+      "answer": "L",
+      "seconds": 2.0877946100081317
+    },
+    {
+      "policy": "internvl",
+      "seed": 400,
+      "answer": "S",
+      "seconds": 3.066443297022488
+    },
+    {
+      "policy": "smolvlm",
+      "seed": 400,
+      "answer": "L",
+      "seconds": 1.161333151976578
+    },
+    {
+      "policy": "internvl",
+      "seed": 403,
+      "answer": "S",
+      "seconds": 2.7947810780024156
+    },
+    {
+      "policy": "smolvlm",
+      "seed": 403,
+      "answer": "L",
+      "seconds": 1.439838805992622
+    },
+    {
+      "policy": "qwen",
+      "seed": 403,
+      "answer": "R",
+      "seconds": 2.0455944589921273
+    },
+    {
+      "policy": "smolvlm",
+      "seed": 414,
+      "answer": "L",
+      "seconds": 1.1993244400364347
+    },
+    {
+      "policy": "qwen",
+      "seed": 414,
+      "answer": "L",
+      "seconds": 2.0414841860183515
+    },
+    {
+      "policy": "internvl",
+      "seed": 414,
+      "answer": "S",
+      "seconds": 2.7607457280391827
+    }
+  ],
+  "median_s": {
+    "qwen": 2.0455944589921273,
+    "internvl": 2.7947810780024156,
+    "smolvlm": 1.1993244400364347
+  }
+}

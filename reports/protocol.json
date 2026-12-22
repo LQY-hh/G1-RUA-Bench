@@ -1,0 +1,8 @@
+{
+  "source": "3d218826652f7f124f761ada14d2a1a6c408947ef4f9dd652a7b1c50d18b2124",
+  "workers": 4,
+  "cpus_per_worker": 8,
+  "episodes": 400,
+  "mujoco": "3.3.7",
+  "order_seed": 403
+}
